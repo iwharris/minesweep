@@ -69,7 +69,7 @@ describe('Board', () => {
 		it('should throw an error if placing a mine out of bounds', () => {
 			expect(() => {
 				board.placeMine([6,6]);
-			}).toThrowError();
+			}).toThrow();
 		});
 	});
 
@@ -135,13 +135,13 @@ describe('Board', () => {
 		it('should throw an error when setting a flag out of bounds', () => {
 			expect(() => {
 				board.setFlag([3,3], Flag.FLAGGED_MINE);
-			}).toThrowError();
+			}).toThrow();
 		});
 
 		it('should throw an error when getting a flag out of bounds', () => {
 			expect(() => {
 				board.getFlag([3,3]);
-			}).toThrowError();
+			}).toThrow();
 		});
 	});
 

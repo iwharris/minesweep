@@ -17,11 +17,17 @@
   "author": "Ian Harris",
   "license": "ISC",
   "dependencies": {
-    "typescript": "^3.5.3"
+    "typescript": "^5.9.3"
   },
   "devDependencies": {
-    "@types/jest": "^24.0.16",
-    "jest": "^24.8.0",
-    "ts-jest": "^24.0.2"
+    "@types/jest": "^30.0.0",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "test-exclude": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
